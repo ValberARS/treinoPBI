@@ -1,0 +1,243 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.2.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY24SU10",
+      "reportVersionAtImport": {
+        "visual": "1.8.100",
+        "report": "2.0.100",
+        "page": "1.3.100"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Custom7090994432312088.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.100",
+        "report": "2.0.100",
+        "page": "1.3.100"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Middle'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY24SU10",
+          "path": "BaseThemes/CY24SU10.json",
+          "type": "BaseTheme"
+        },
+        {
+          "name": "usa.states.topo",
+          "path": "Shapemaps/usa.states.topo.json",
+          "type": "ShapeMap"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "archive-box-solid-ffffff1511113514336555.svg",
+          "path": "archive-box-solid-ffffff1511113514336555.svg",
+          "type": "Image"
+        },
+        {
+          "name": "arrow-up-tray-3232328956694180266318.svg",
+          "path": "arrow-up-tray-3232328956694180266318.svg",
+          "type": "Image"
+        },
+        {
+          "name": "chart-pie-fill-ffffff11143357742463655.svg",
+          "path": "chart-pie-fill-ffffff11143357742463655.svg",
+          "type": "Image"
+        },
+        {
+          "name": "chat-bubble-left-right-b3b3b39206046625254378.svg",
+          "path": "chat-bubble-left-right-b3b3b39206046625254378.svg",
+          "type": "Image"
+        },
+        {
+          "name": "chat-bubble-left-right-ffffff27896894172587905.svg",
+          "path": "chat-bubble-left-right-ffffff27896894172587905.svg",
+          "type": "Image"
+        },
+        {
+          "name": "chat-bubble-left-right-ffffff6299372597414148.svg",
+          "path": "chat-bubble-left-right-ffffff6299372597414148.svg",
+          "type": "Image"
+        },
+        {
+          "name": "cog-6-tooth-fill-ffffff5143821378848132.svg",
+          "path": "cog-6-tooth-fill-ffffff5143821378848132.svg",
+          "type": "Image"
+        },
+        {
+          "name": "cog-6-tooth-fill-ffffff8432116903682121.svg",
+          "path": "cog-6-tooth-fill-ffffff8432116903682121.svg",
+          "type": "Image"
+        },
+        {
+          "name": "cog-6-tooth-outline-b3b3b38366654584605998.svg",
+          "path": "cog-6-tooth-outline-b3b3b38366654584605998.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Custom7090994432312088.json",
+          "path": "Custom7090994432312088.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "document-text-ffffff32602319354466336.svg",
+          "path": "document-text-ffffff32602319354466336.svg",
+          "type": "Image"
+        },
+        {
+          "name": "funnel-outline-32323249740513866400404.svg",
+          "path": "funnel-outline-32323249740513866400404.svg",
+          "type": "Image"
+        },
+        {
+          "name": "funnel-outline24378250519364753.svg",
+          "path": "funnel-outline24378250519364753.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Iwa_PP_Spotify_27836524094026401.png",
+          "path": "Iwa_PP_Spotify_27836524094026401.png",
+          "type": "Image"
+        },
+        {
+          "name": "presentation-chart-line-fill-f39066074908951953.svg",
+          "path": "presentation-chart-line-fill-f39066074908951953.svg",
+          "type": "Image"
+        },
+        {
+          "name": "presentation-chart-line-fill-f45124214278954944.svg",
+          "path": "presentation-chart-line-fill-f45124214278954944.svg",
+          "type": "Image"
+        },
+        {
+          "name": "presentation-chart-line-outlin0020417315081853182.svg",
+          "path": "presentation-chart-line-outlin0020417315081853182.svg",
+          "type": "Image"
+        },
+        {
+          "name": "shopping-bag-fill-ffffff14282017311794037.svg",
+          "path": "shopping-bag-fill-ffffff14282017311794037.svg",
+          "type": "Image"
+        },
+        {
+          "name": "shopping-bag-fill-ffffff9306389592444896.svg",
+          "path": "shopping-bag-fill-ffffff9306389592444896.svg",
+          "type": "Image"
+        },
+        {
+          "name": "shopping-bag-outline-b3b3b37208397093347152.svg",
+          "path": "shopping-bag-outline-b3b3b37208397093347152.svg",
+          "type": "Image"
+        },
+        {
+          "name": "shopping-cart-fill-ffffff1533726071369913.svg",
+          "path": "shopping-cart-fill-ffffff1533726071369913.svg",
+          "type": "Image"
+        },
+        {
+          "name": "shopping-cart-fill-ffffff8920524609219128.svg",
+          "path": "shopping-cart-fill-ffffff8920524609219128.svg",
+          "type": "Image"
+        },
+        {
+          "name": "shopping-cart-outline-b3b3b38514012496648486.svg",
+          "path": "shopping-cart-outline-b3b3b38514012496648486.svg",
+          "type": "Image"
+        },
+        {
+          "name": "squares-2x2-fill-ffffff14201415651116245.svg",
+          "path": "squares-2x2-fill-ffffff14201415651116245.svg",
+          "type": "Image"
+        },
+        {
+          "name": "SUPERSTORE_NEW_LOGO08741183345276948.png",
+          "path": "SUPERSTORE_NEW_LOGO08741183345276948.png",
+          "type": "Image"
+        },
+        {
+          "name": "users-fill-ffffff6612739195217621.svg",
+          "path": "users-fill-ffffff6612739195217621.svg",
+          "type": "Image"
+        },
+        {
+          "name": "users-fill-ffffff917604619256003.svg",
+          "path": "users-fill-ffffff917604619256003.svg",
+          "type": "Image"
+        },
+        {
+          "name": "users-outline-b3b3b319753464941568266.svg",
+          "path": "users-outline-b3b3b319753464941568266.svg",
+          "type": "Image"
+        },
+        {
+          "name": "wallet-fill-ffffff0432780802566064.svg",
+          "path": "wallet-fill-ffffff0432780802566064.svg",
+          "type": "Image"
+        },
+        {
+          "name": "x-mark-3232326867422059642424.svg",
+          "path": "x-mark-3232326867422059642424.svg",
+          "type": "Image"
+        },
+        {
+          "name": "x-mark-ffffff14115717149013274.svg",
+          "path": "x-mark-ffffff14115717149013274.svg",
+          "type": "Image"
+        },
+        {
+          "name": "x-mark-ffffff9987845374379607.svg",
+          "path": "x-mark-ffffff9987845374379607.svg",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}
